@@ -1,4 +1,4 @@
-Welcome to the PokemonGo-Bot wiki!
+# Welcome to the PokemonGo-Bot wiki!
 
 Repeat after me: "I understand that my Pokémon Go account will absolutely be terminated if I use this bot"
 
