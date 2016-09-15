@@ -6,3 +6,4 @@ Odds are, this statement will be true 99% of the time. If you are not ok with lo
 
 Thankfully, Pokémon Go accounts are easy to come by!
 
+[Creating an Account to use with the Bot](https://github.com/Ar1i/PokemonGo-Bot/wiki/Creating-an-account-to-use-with-the-Bot)
